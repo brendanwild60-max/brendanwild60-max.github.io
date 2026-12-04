@@ -64,6 +64,7 @@
 
 <nav aria-label="Sections"><div class="wrap"><ul>
   <li><a href="#agents">AI agents</a></li>
+  <li><a href="#apps">Apps</a></li>
   <li><a href="#videos">Videos made with code</a></li>
   <li><a href="#explainers">3D explainers</a></li>
   <li><a href="#thumbnails">Thumbnails</a></li>
@@ -106,6 +107,36 @@
       <p>Turns hours of gameplay recordings into vertical short-video candidates. It scores moments with transcripts, audio loudness and a local vision model.</p>
       <ul class="tags"><li>Ollama</li><li>faster-whisper</li><li>ffmpeg</li></ul>
       <a class="more" href="https://github.com/brendanwild60-max/deadlock-shorts">Code and README</a>
+    </article>
+  </div>
+</section>
+
+<section id="apps" aria-labelledby="apps-h">
+  <h2 id="apps-h">Apps</h2>
+  <p class="sub">An iPhone app and a desktop tool I built and use.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>Semesterly <span style="font-weight:500;color:var(--muted)">(iOS)</span></h3>
+      <p>Turns a syllabus into a semester plan. Import a PDF or Word file, or photograph a printed syllabus.
+        It finds the courses and due dates, schedules reminders, and shows what's next in home screen and lock screen widgets.</p>
+      <ul>
+        <li>All parsing runs on the phone, with Apple's PDF, text recognition and date detection frameworks.</li>
+        <li>No accounts, servers or analytics. The app makes no network requests of its own.</li>
+        <li>Version 1.2</li>
+      </ul>
+      <ul class="tags"><li>Swift</li><li>SwiftUI</li><li>PDFKit</li><li>Vision</li><li>WidgetKit</li></ul>
+      <a class="more" href="https://brendanwild60-max.github.io/ezcollege-privacy/">Privacy policy</a>
+    </article>
+    <article class="card">
+      <h3>Podclip</h3>
+      <p>Cuts short clips from podcast episodes for my YouTube channels. It transcribes an episode on my computer, picks
+        passages that stand on their own, renders them as vertical videos with captions, and schedules the uploads.</p>
+      <ul>
+        <li>Signs in with Google OAuth and checks it is uploading to the right channel before a video goes up.</li>
+        <li>Reads my own view and retention figures from YouTube Analytics.</li>
+      </ul>
+      <ul class="tags"><li>YouTube Data API</li><li>OAuth</li><li>Local transcription</li></ul>
+      <a class="more" href="https://brendanwild60-max.github.io/podclip-app/">Project page</a>
     </article>
   </div>
 </section>
@@ -168,7 +199,6 @@
     <figure class="art"><img src="img/design/Thumb1_Future.jpg" alt="YouTube thumbnail reading The Future of Deadlock" loading="lazy"><figcaption><strong>The Future of Deadlock</strong>Photoshop</figcaption></figure>
     <figure class="art"><img src="img/design/Thumb2_Chess.jpg" alt="YouTube thumbnail reading Checkmate with game characters on a chessboard" loading="lazy"><figcaption><strong>Checkmate</strong>Photoshop</figcaption></figure>
   </div>
-  <p class="note">Also self-taught in iOS development with SwiftUI, PDFKit, Vision, SwiftData and EventKit. Those projects are coming to GitHub soon.</p>
 </section>
 
 </main>
